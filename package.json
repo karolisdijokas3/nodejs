@@ -1,0 +1,12 @@
+{
+  "name": "express-su-logs",
+  "version": "1.0.0",
+  "description": "Simple Hello World Express app that logs every 10 seconds",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
